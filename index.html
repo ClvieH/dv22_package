@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小兔鲜儿-新鲜、惠民、快捷！</title>
+  <!-- 添加浏览器小图标 -->
+  <link rel="icon" type="image/x-icon" href="./uploads/logo.png">
+  <link rel="shortcut icon" href="./uploads/logo.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./uploads/logo.png">
+  <!-- 添加 Font Awesome 图标库 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- 快捷导航 shortcut -->
+  <div class="shortcut">
+    <div class="wrapper">
+      <ul>
+        <li><a data-page="login">请先登录</a></li>
+        <li><a data-page="register">免费注册</a></li>
+        <li><a data-page="orders">我的订单</a></li>
+        <li><a data-page="member">会员中心</a></li>
+        <li><a data-page="help">帮助中心</a></li>
+        <li><a data-page="service">在线客服</a></li>
+        <li><a data-page="mobile"><i class="fas fa-mobile-alt"></i> 手机版</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 头部 header -->
+  <div class="header wrapper">
+    <!-- logo区域 - 已替换为图片 -->
+    <div class="logo">
+      <a href="./index.html">
+        <img src="./images/logo.png" alt="小兔鲜儿">
+      </a>
+    </div>
+    <!-- 导航区域 nav -->
+    <div class="nav">
+      <ul>
+        <li><a href="./index.html">首页</a></li>
+        <li><a data-page="fresh">生鲜</a></li>
+        <li><a data-page="food">美食</a></li>
+        <li><a data-page="kitchen">餐厨</a></li>
+        <li><a data-page="appliance">电器</a></li>
+        <li><a data-page="home">家居</a></li>
+        <li><a data-page="care">洗护</a></li>
+        <li><a data-page="baby">孕婴</a></li>
+        <li><a data-page="clothing">服装</a></li>
+      </ul>
+    </div>
+    <!-- 搜索区域 search -->
+    <div class="search">
+      <i class="fas fa-search"></i>
+      <input type="text" placeholder="搜一搜">
+    </div>
+    <!-- 购物车 cart -->
+    <div class="cart">
+    <a data-page="cart">
+      <i class="fas fa-shopping-cart"></i>
+      <i>22</i>
+    </a>
+    </div>
+  </div>
+
+  <!-- banner区域 -->
+  <div class="banner">
+    <div class="wrapper">
+      <!-- 侧导航栏 subnav -->
+      <ul class="subnav">
+        <li>
+          <div class="category-main">
+            <h4>生鲜果蔬</h4>
+            <div class="sub-categories">
+              <a data-page="fresh-fruit">水果</a>
+              <a data-page="fresh-vegetable">蔬菜</a>
+            </div>
+          </div>
+          <a data-page="fresh" class="arrow"><i class="fas fa-chevron-right"></i></a>
+        </li>
+        <li>
+          <div class="category-main">
+            <h4>美食推荐</h4>
+            <div class="sub-categories">
+              <a data-page="food-bread">面包</a>
+              <a data-page="food-nuts">干果</a>
+            </div>
+          </div>
+          <a data-page="food" class="arrow"><i class="fas fa-chevron-right"></i></a>
+        </li>
+        <li>
+          <div class="category-main">
+            <h4>数码电子</h4>
+            <div class="sub-categories">
+              <a data-page="digital-phone">手机</a>
+              <a data-page="digital-computer">电脑</a>
+            </div>
+          </div>
+          <a data-page="digital" class="arrow"><i class="fas fa-chevron-right"></i></a>
+        </li>
+        <li>
+          <div class="category-main">
+            <h4>家庭电器</h4>
+            <div class="sub-categories">
+              <a data-page="appliance-tv">电视</a>
+              <a data-page="appliance-fridge">冰箱</a>
+            </div>
+          </div>
+          <a data-page="appliance" class="arrow"><i class="fas fa-chevron-right"></i></a>
+        </li>
+        <li>
+          <div class="category-main">
+            <h4>厨房用品</h4>
+            <div class="sub-categories">
+              <a data-page="kitchen-appliance">厨房电器</a>
+              <a data-page="kitchen-utensils">餐具</a>
+            </div>
+          </div>
+          <a data-page="kitchen" class="arrow"><i class="fas fa-chevron-right"></i></a>
+        </li>
+        <li>
+          <div class="category-main">
+            <h4>居家生活</h4>
+            <div class="sub-categories">
+              <a data-page="home-bedding">床品</a>
+              <a data-page="home-bedsheet">四件套</a>
+              <a data-page="home-pillow">被枕</a>
+            </div>
+          </div>
+          <a data-page="home" class="arrow"><i class="fas fa-chevron-right"></i></a>
+        </li>
+        <li>
+          <div class="category-main">
+            <h4>洗护美妆</h4>
+            <div class="sub-categories">
+              <a data-page="care-hair">洗发</a>
+              <a data-page="care-face">洁面</a>
+              <a data-page="care-makeup">美妆</a>
+            </div>
+          </div>
+          <a data-page="care" class="arrow"><i class="fas fa-chevron-right"></i></a>
+        </li>
+        <li>
+          <div class="category-main">
+            <h4>孕婴用品</h4>
+            <div class="sub-categories">
+              <a data-page="baby-milk">奶粉</a>
+              <a data-page="baby-toy">玩具</a>
+              <a data-page="baby-clothing">服装</a>
+            </div>
+          </div>
+          <a data-page="baby" class="arrow"><i class="fas fa-chevron-right"></i></a>
+        </li>
+        <li>
+          <div class="category-main">
+            <h4>服饰穿搭</h4>
+            <div class="sub-categories">
+              <a data-page="clothing-women">女装</a>
+              <a data-page="clothing-men">男装</a>
+            </div>
+          </div>
+          <a data-page="clothing" class="arrow"><i class="fas fa-chevron-right"></i></a>
+        </li>
+        <li>
+          <div class="category-main">
+            <h4>日用杂货</h4>
+            <div class="sub-categories">
+              <a data-page="daily-outdoor">户外</a>
+              <a data-page="daily-book">图书</a>
+            </div>
+          </div>
+          <a data-page="daily" class="arrow"><i class="fas fa-chevron-right"></i></a>
+        </li>
+      </ul>
+      
+      <!-- 轮播图容器 -->
+      <div class="pic-container">
+        <!-- 轮播图 pic -->
+        <ul class="pic">
+          <li><img src="./uploads/banner1.png" alt="中秋月饼促销"></li>
+          <li><img src="./uploads/banner2.png" alt="限时5折"></li>
+          <li><img src="./uploads/banner3.png" alt="满减活动"></li>
+        </ul>
+        
+        <!-- 轮播图导航箭头 -->
+        <div class="banner-nav">
+          <button class="prev"><i class="fas fa-chevron-left"></i></button>
+          <button class="next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        
+        <!-- 圆点指示器 -->
+        <ol>
+          <li class="active" data-index="0"></li>
+          <li data-index="1"></li>
+          <li data-index="2"></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- 新鲜好物板块 -->
+  <div class="fresh-goods">
+    <div class="title">
+      <div class="title-content">
+        <h3>新鲜好物</h3>
+        <p>新鲜出炉 品质靠谱</p>
+      </div>
+      <a class="all" data-page="fresh-goods-all">查看全部 <i class="fas fa-chevron-right"></i></a>
+    </div>
+    <div class="fresh-content">
+      <div class="fresh-grid">
+        <div class="fresh-card" data-page="fresh-goods-1">
+          <div class="image-container">
+            <img src="./uploads/新鲜好物1.png" alt="KN95级黄兰迪色防护口罩">
+          </div>
+          <div class="content">
+            <div class="name">KN95级黄兰迪色防护口罩</div>
+            <div class="desc">超值过滤率≥98% 超值滤清 超值包装</div>
+            <div class="price">￥79</div>
+          </div>
+        </div>
+        <div class="fresh-card" data-page="fresh-goods-2">
+          <div class="image-container">
+            <img src="./uploads/新鲜好物2.png" alt="紫檀外独板三层普洱茶盒">
+          </div>
+          <div class="content">
+            <div class="name">紫檀外独板三层普洱茶盒</div>
+            <div class="desc">精美包装 茶香四溢</div>
+            <div class="price">￥566</div>
+          </div>
+        </div>
+        <div class="fresh-card" data-page="fresh-goods-3">
+          <div class="image-container">
+            <img src="./uploads/新鲜好物3.png" alt="法拉蒙高颜值记录本可定制">
+          </div>
+          <div class="content">
+            <div class="name">法拉蒙高颜值记录本可定制</div>
+            <div class="desc">精美设计 可定制封面</div>
+            <div class="price">￥58</div>
+          </div>
+        </div>
+        <div class="fresh-card" data-page="fresh-goods-4">
+          <div class="image-container">
+            <img src="./uploads/新鲜好物4.png" alt="科技布布艺沙发">
+          </div>
+          <div class="content">
+            <div class="name">科技布布艺沙发</div>
+            <div class="desc">舒适耐用 简约设计</div>
+            <div class="price">￥3579</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 人气推荐板块 -->
+  <div class="popular-recommend">
+    <div class="title">
+      <div class="title-content">
+        <h3>人气推荐</h3>
+        <p>人气爆款 不容错过</p>
+      </div>
+      <a class="all" data-page="popular-all">查看全部 <i class="fas fa-chevron-right"></i></a>
+    </div>
+    <div class="popular-content">
+      <div class="popular-grid">
+        <div class="popular-card" data-page="popular-1">
+          <div class="image-container">
+            <img src="./uploads/人气推荐1.png" alt="畅销好书">
+          </div>
+          <div class="content">
+            <div class="name">畅销好书</div>
+            <div class="desc">低至9.9元</div>
+            <div class="price">￥9.9起</div>
+          </div>
+        </div>
+        <div class="popular-card" data-page="popular-2">
+          <div class="image-container">
+            <img src="./uploads/人气推荐2.png" alt="电脑数码 镇店好物">
+          </div>
+          <div class="content">
+            <div class="name">电脑数码 镇店好物</div>
+            <div class="desc">满1000元减100</div>
+            <div class="price">￥199起</div>
+          </div>
+        </div>
+        <div class="popular-card" data-page="popular-3">
+          <div class="image-container">
+            <img src="./uploads/人气推荐3.png" alt="益企中秋节">
+          </div>
+          <div class="content">
+            <div class="name">益企中秋节</div>
+            <div class="desc">企业专享10件6折</div>
+            <div class="price">￥49起</div>
+          </div>
+        </div>
+        <div class="popular-card" data-page="popular-4">
+          <div class="image-container">
+            <img src="./uploads/人气推荐4.png" alt="鲜花园艺馆">
+          </div>
+          <div class="content">
+            <div class="name">鲜花园艺馆</div>
+            <div class="desc">低至9.9元起</div>
+            <div class="price">￥9.9起</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!-- 热门品牌板块 -->
+<div class="hot-brands">
+  <div class="title">
+    <div class="title-content">
+      <h3>热门品牌</h3>
+      <p>国际经典 品质认证</p>
+    </div>
+    <a class="all" data-page="brands-all">查看全部 <i class="fas fa-chevron-right"></i></a>
+  </div>
+  <div class="brands-content">
+    <div class="brands-grid">
+      <div class="brand-card" data-page="brand-1">
+        <div class="brand-logo"><img src="./uploads/热门品牌1.png" alt="edition"></div>
+        <div class="brand-info">
+          <!-- <div class="brand-name">edition</div>
+          <div class="brand-promo">大牌直降5折起</div> -->
+        </div>
+      </div>
+      <div class="brand-card" data-page="brand-2">
+        <div class="brand-logo"><img src="./uploads/热门品牌2.png" alt="inman"></div>
+        <div class="brand-info">
+          <!-- <div class="brand-name">inman</div>
+          <div class="brand-promo">夏季爆款钜惠</div> -->
+        </div>
+      </div>
+      <div class="brand-card" data-page="brand-3">
+        <div class="brand-logo"><img src="./uploads/热门品牌3.png" alt="PEACEBIRD"></div>
+        <div class="brand-info">
+          <!-- <div class="brand-name">PEACEBIRD</div> -->
+          <!-- <div class="brand-promo">全场1件7.5折</div> -->
+        </div>
+      </div>
+      <div class="brand-card" data-page="brand-4">
+        <div class="brand-logo"><img src="./uploads/热门品牌4.png" alt="ONLY"></div>
+        <div class="brand-info">
+          <!-- <div class="brand-name">ONLY</div>
+          <div class="brand-promo">2件8折 3件7折</div> -->
+        </div>
+      </div>
+      <div class="brand-card" data-page="brand-5">
+        <div class="brand-logo"><img src="./uploads/热门品牌5.png" alt="欧莎"></div>
+        <!-- <div class="brand-info">
+          <div class="brand-name">欧莎</div>
+          <div class="brand-promo">到手低至5.5折</div> -->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- 生鲜区域 - 图1格式 -->
+  <div class="section-type1">
+    <div class="title">
+      <div class="title-container">
+        <div class="title-content">
+          <h3>生鲜</h3>
+          <p>高温蒸煮 牢牢锁住板栗原香</p>
+        </div>
+        <div class="category-tags">
+          <span class="category-tag active" data-page="fresh-hot">热门</span>
+          <span class="category-tag" data-page="fresh-vegetable">蔬菜</span>
+          <span class="category-tag" data-page="fresh-meat">肉禽蛋</span>
+          <span class="category-tag" data-page="fresh-fruit">水果</span>
+          <span class="category-tag" data-page="fresh-seafood">海鲜</span>
+          <span class="category-tag" data-page="fresh-snack">零食</span>
+          <span class="category-tag" data-page="fresh-drink">饮料</span>
+        </div>
+        <a class="all" data-page="fresh-all">查看全部 <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+    
+    <div class="promo-info">生鲜馆 全场3件8折</div>
+    
+    <div class="section-content">
+      <!-- 左侧长图 -->
+      <div class="left-banner" data-page="fresh-banner">
+        <img src="./uploads2/fresh_goods_cover.png" alt="生鲜馆精选">
+        <div class="banner-text">
+          <!-- <h4>生鲜馆</h4>
+          <p>全场3件8折</p> -->
+        </div>
+      </div>
+      
+      <!-- 右侧商品网格 -->
+      <div class="goods-grid">
+        <div class="goods-card" data-page="fresh-1">
+          <div class="image-container">
+            <img src="./uploads2/fresh_goods_1.jpg" alt="美威 智利原味三文鱼排">
+          </div>
+          <div class="content">
+            <div class="name">美威 智利原味三文鱼排</div>
+            <div class="desc">240g/袋 4片装</div>
+            <div class="price">￥69</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="fresh-2">
+          <div class="image-container">
+            <img src="./uploads2/fresh_goods_2.jpg" alt="红功夫 麻辣小龙虾1.5kg">
+          </div>
+          <div class="content">
+            <div class="name">红功夫 麻辣小龙虾1.5kg</div>
+            <div class="desc">4-6钱/25-32只</div>
+            <div class="price">￥99</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="fresh-3">
+          <div class="image-container">
+            <img src="./uploads2/fresh_goods_3.jpg" alt="三都港 冷冻无公害黄花鱼">
+          </div>
+          <div class="content">
+            <div class="name">三都港 冷冻无公害黄花鱼</div>
+            <div class="desc">700g 2条 袋装</div>
+            <div class="price">￥59</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="fresh-4">
+          <div class="image-container">
+            <img src="./uploads2/fresh_goods_4.jpg" alt="渔公码头 大连鲜食入味
+">
+          </div>
+          <div class="content">
+            <div class="name">渔公码头 大连鲜食入味</div>
+            <div class="desc">即食海参 辽参刺参</div>
+            <div class="price">￥899.9</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="fresh-5">
+          <div class="image-container">
+            <img src="./uploads2/fresh_goods_5.jpg" alt="越南白心火龙果4个装">
+          </div>
+          <div class="content">
+            <div class="name">越南白心火龙果4个装</div>
+            <div class="desc">标准果400-550g</div>
+            <div class="price">￥29.9</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="fresh-6">
+          <div class="image-container">
+            <img src="./uploads2/fresh_goods_6.jpg" alt="广西沃柑 新鲜水果">
+          </div>
+          <div class="content">
+            <div class="name">广西沃柑 新鲜水果</div>
+            <div class="desc">柑橘1.5kg</div>
+            <div class="price">￥18.90</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="fresh-7">
+          <div class="image-container">
+            <img src="./uploads2/fresh_goods_7.jpg" alt="进口 牛油果 6个装">
+          </div>
+          <div class="content">
+            <div class="name">进口 牛油果 6个装</div>
+            <div class="desc">单果重约130-180g</div>
+            <div class="price">￥88.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="fresh-8">
+          <div class="image-container">
+            <img src="./uploads2/fresh_goods_8.jpg" alt="泰国进口山竹5A级">
+          </div>
+          <div class="content">
+            <div class="name">泰国进口山竹5A级</div>
+            <div class="desc">1500g/袋 6-8个装</div>
+            <div class="price">￥79.9</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 服饰区域 - 图1格式 -->
+  <div class="section-type1">
+    <div class="title">
+      <div class="title-container">
+        <div class="title-content">
+          <h3>服饰</h3>
+          <p>时尚潮流 品质舒适</p>
+        </div>
+        <div class="category-tags">
+          <span class="category-tag active" data-page="clothing-hot">热门</span>
+          <span class="category-tag" data-page="clothing-women">女装</span>
+          <span class="category-tag" data-page="clothing-luxury">奢侈品</span>
+          <span class="category-tag" data-page="clothing-pants">裤装</span>
+          <span class="category-tag" data-page="clothing-shirt">衬衫</span>
+          <span class="category-tag" data-page="clothing-tshirt">T恤</span>
+          <span class="category-tag" data-page="clothing-underwear">内衣</span>
+        </div>
+        <a class="all" data-page="clothing-all">查看全部 <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+    
+    <div class="promo-info">服饰馆 3折起狂欢</div>
+    
+    <div class="section-content">
+      <!-- 左侧长图 -->
+      <div class="left-banner" data-page="clothing-banner">
+        <img src="./uploads3/clothes_goods_cover.jpg" alt="服饰馆精选">
+        <div class="banner-text">
+          <h4>服饰馆</h4>
+          <p>3折起狂欢</p>
+        </div>
+      </div>
+      
+      <!-- 右侧商品网格 -->
+      <div class="goods-grid">
+        <div class="goods-card" data-page="clothing-1">
+          <div class="image-container">
+            <img src="./uploads3/clothes_goods_1.jpg" alt="黑白系带帆布鞋">
+          </div>
+          <div class="content">
+            <div class="name">黑白系带帆布鞋</div>
+            <div class="desc">低帮休闲帆布鞋（黑白配色款式）</div>
+            <div class="price">￥71.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="clothing-2">
+          <div class="image-container">
+            <img src="./uploads3/clothes_goods_2.jpg" alt="多色表带组合">
+          </div>
+          <div class="content">
+            <div class="name">多色表带组合</div>
+            <div class="desc">含粉色等多款针扣式表带</div>
+            <div class="price">￥119.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="clothing-3">
+          <div class="image-container">
+            <img src="./uploads3/clothes_goods_3.jpg" alt="红色扣饰手提包">
+          </div>
+          <div class="content">
+            <div class="name">红色扣饰手提包</div>
+            <div class="desc">红色皮质单肩 / 手提两用包</div>
+            <div class="price">￥699.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="clothing-4">
+          <div class="image-container">
+            <img src="./uploads3/clothes_goods_4.jpg" alt="ONLY 品牌上衣 + 半裙套装">
+          </div>
+          <div class="content">
+            <div class="name">ONLY 品牌上衣 + 半裙套装</div>
+            <div class="desc">时尚女装套装，舒适面料</div>
+            <div class="price">￥565.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="clothing-5">
+          <div class="image-container">
+            <img src="./uploads3/clothes_goods_5.jpg" alt="POLO 男士白色短袖 T 恤">
+          </div>
+          <div class="content">
+            <div class="name">POLO 男士白色短袖 T 恤</div>
+            <div class="desc">舒适透气，经典款式</div>
+            <div class="price">￥229.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="clothing-6">
+          <div class="image-container">
+            <img src="./uploads3/clothes_goods_6.jpg" alt="迷彩配色运动鞋">
+          </div>
+          <div class="content">
+            <div class="name">迷彩配色运动鞋</div>
+            <div class="desc">舒适透气，时尚设计</div>
+            <div class="price">￥99.99</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="clothing-7">
+          <div class="image-container">
+            <img src="./uploads3/clothes_goods_7.jpg" alt="Dickies 黑色工装鞋">
+          </div>
+          <div class="content">
+            <div class="name">Dickies 黑色工装鞋</div>
+            <div class="desc">耐用舒适，经典款式</div>
+            <div class="price">￥149.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="clothing-8">
+          <div class="image-container">
+            <img src="./uploads3/clothes_goods_8.jpg" alt="深蓝色无袖背心">
+          </div>
+          <div class="content">
+            <div class="name">深蓝色无袖背心</div>
+            <div class="desc">舒适透气，时尚设计</div>
+            <div class="price">￥269.00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 餐厨区域 - 图1格式 -->
+  <div class="section-type1">
+    <div class="title">
+      <div class="title-container">
+        <div class="title-content">
+          <h3>餐厨</h3>
+          <p>厨房好物 烹饪乐趣</p>
+        </div>
+        <div class="category-tags">
+          <span class="category-tag active" data-page="kitchen-hot">热门</span>
+          <span class="category-tag" data-page="kitchen-utensils">厨具</span>
+          <span class="category-tag" data-page="kitchen-water">水具</span>
+          <span class="category-tag" data-page="kitchen-light">灯具</span>
+          <span class="category-tag" data-page="kitchen-hardware">五金</span>
+          <span class="category-tag" data-page="kitchen-material">家装材料</span>
+          <span class="category-tag" data-page="kitchen-home">居家好物</span>
+        </div>
+        <a class="all" data-page="kitchen-all">查看全部 <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+    
+    <div class="section-content">
+      <!-- 左侧长图 -->
+      <div class="left-banner" data-page="kitchen-banner">
+        <img src="./uploads4/kitchen_goods_cover.jpg" alt="餐厨精选">
+        <div class="banner-text">
+          <h4>小白也能做蛋糕</h4>
+          <p>轻松上手</p>
+        </div>
+      </div>
+      
+      <!-- 右侧商品网格 -->
+      <div class="goods-grid">
+        <div class="goods-card" data-page="kitchen-1">
+          <div class="image-container">
+            <img src="./uploads4/kitchen_goods_1.jpg" alt="便携餐具套装（含叉勺筷 + 收纳盒）">
+          </div>
+          <div class="content">
+            <div class="name">便携餐具套装（含叉勺筷 + 收纳盒）</div>
+            <div class="desc">轻便实用，方便携带</div>
+            <div class="price">￥69.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="kitchen-2">
+          <div class="image-container">
+            <img src="./uploads4/kitchen_goods_2.jpg" alt="多色手柄牙刷 6 支装">
+          </div>
+          <div class="content">
+            <div class="name">多色手柄牙刷 6 支装</div>
+            <div class="desc">实用耐用，清洁口腔</div>
+            <div class="price">￥99.99</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="kitchen-3">
+          <div class="image-container">
+            <img src="./uploads4/kitchen_goods_3.jpg" alt="免手洗拖把套装">
+          </div>
+          <div class="content">
+            <div class="name">免手洗拖把套装</div>
+            <div class="desc">轻松清洁，省时省力</div>
+            <div class="price">￥32.99</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="kitchen-4">
+          <div class="image-container">
+            <img src="./uploads4/kitchen_goods_4.jpg" alt="绿色瓶装洗洁精 3 瓶装">
+          </div>
+          <div class="content">
+            <div class="name">绿色瓶装洗洁精 3 瓶装</div>
+            <div class="desc">环保配方，强效去油</div>
+            <div class="price">￥35.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="kitchen-5">
+          <div class="image-container">
+            <img src="./uploads4/kitchen_goods_5.jpg" alt="粉色瓶装衣物柔顺剂">
+          </div>
+          <div class="content">
+            <div class="name">粉色瓶装衣物柔顺剂</div>
+            <div class="desc">柔顺衣物，呵护纤维</div>
+            <div class="price">￥30.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="kitchen-6">
+          <div class="image-container">
+            <img src="./uploads4/kitchen_goods_6.jpg" alt="洁成品牌抹布 3 片装">
+          </div>
+          <div class="content">
+            <div class="name">洁成品牌抹布 3 片装</div>
+            <div class="desc">高效清洁，耐用实用</div>
+            <div class="price">￥69.99</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="kitchen-7">
+          <div class="image-container">
+            <img src="./uploads4/kitchen_goods_7.jpg" alt="双桶免手洗旋转拖把">
+          </div>
+          <div class="content">
+            <div class="name">双桶免手洗旋转拖把</div>
+            <div class="desc">高效清洁，省时省力</div>
+            <div class="price">￥59.99</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="kitchen-8">
+          <div class="image-container">
+            <img src="./uploads4/kitchen_goods_8.jpg" alt="AXE 斧头牌瓶装洗洁精">
+          </div>
+          <div class="content">
+            <div class="name">AXE 斧头牌瓶装洗洁精</div>
+            <div class="desc">AXE 品牌瓶装洗洁精</div>
+            <div class="price">￥56.99</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 居家区域 - 图1格式 -->
+  <div class="section-type1">
+    <div class="title">
+      <div class="title-container">
+        <div class="title-content">
+          <h3>居家</h3>
+          <p>舒适生活 品质家居</p>
+        </div>
+        <div class="category-tags">
+          <span class="category-tag active" data-page="home-hot">热门</span>
+          <span class="category-tag" data-page="home-furniture">家具</span>
+          <span class="category-tag" data-page="home-textile">家纺</span>
+          <span class="category-tag" data-page="home-decoration">装饰</span>
+          <span class="category-tag" data-page="home-storage">收纳</span>
+          <span class="category-tag" data-page="home-clean">清洁</span>
+          <span class="category-tag" data-page="home-bathroom">卫浴</span>
+        </div>
+        <a class="all" data-page="home-all">查看全部 <i class="fas fa-chevron-right"></i></a>
+      </div>
+    </div>
+    
+    <div class="section-content">
+      <!-- 左侧长图 -->
+      <div class="left-banner" data-page="home-banner">
+        <img src="./uploads5/home_goods_cover.jpg" alt="居家精选">
+        <div class="banner-text">
+          <h4>居家好物</h4>
+          <p>舒适生活</p>
+        </div>
+      </div>
+      
+      <!-- 右侧商品网格 -->
+      <div class="goods-grid">
+        <div class="goods-card" data-page="home-1">
+          <div class="image-container">
+            <img src="./uploads5/home_goods_1.jpg" alt="黑色集成灶">
+          </div>
+          <div class="content">
+            <div class="name">黑色集成灶</div>
+            <div class="desc">高效节能，智能控制</div>
+            <div class="price">￥3999.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="home-2">
+          <div class="image-container">
+            <img src="./uploads5/home_goods_2.jpg" alt="离子交换树脂软水盐">
+          </div>
+          <div class="content">
+            <div class="name">离子交换树脂软水盐</div>
+            <div class="desc">高效软化水质，保护家电</div>
+            <div class="price">￥29.90</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="home-3">
+          <div class="image-container">
+            <img src="./uploads5/home_goods_3.jpg" alt="蓝色便携滤水壶">
+          </div>
+          <div class="content">
+            <div class="name">蓝色便携滤水壶</div>
+            <div class="desc">便携设计，滤除杂质</div>
+            <div class="price">￥39.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="home-4">
+          <div class="image-container">
+            <img src="./uploads5/home_goods_4.jpg" alt="玻璃材质电水壶">
+          </div>
+          <div class="content">
+            <div class="name">玻璃材质电水壶</div>
+            <div class="desc">耐热玻璃，快速加热</div>
+            <div class="price">￥79.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="home-5">
+          <div class="image-container">
+            <img src="./uploads5/home_goods_5.jpg" alt="床品套装（含床垫、枕头）">
+          </div>
+          <div class="content">
+            <div class="name">床品套装（含床垫、枕头）</div>
+            <div class="desc">舒适柔软，提升睡眠质量</div>
+            <div class="price">￥199.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="home-6">
+          <div class="image-container">
+            <img src="./uploads5/home_goods_6.jpg" alt="便携榨汁杯（含储物罐）">
+          </div>
+          <div class="content">
+            <div class="name">便携榨汁杯（含储物罐）</div>
+            <div class="desc">便携设计，方便实用</div>
+            <div class="price">￥99.00</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="home-7">
+          <div class="image-container">
+            <img src="./uploads5/home_goods_7.jpg" alt="厨房电子秤 + 硅胶垫套装">
+          </div>
+          <div class="content">
+            <div class="name">厨房电子秤 + 硅胶垫套装</div>
+            <div class="desc">精准称重，防滑设计</div>
+            <div class="price">￥59.90</div>
+          </div>
+        </div>
+        <div class="goods-card" data-page="home-8">
+          <div class="image-container">
+            <img src="./uploads5/home_goods_8.jpg" alt="木质床具套装（含床、床头柜、台灯）">
+          </div>
+          <div class="content">
+            <div class="name">木质床具套装（含床、床头柜、台灯）</div>
+            <div class="desc">优质木材，经典设计</div>
+            <div class="price">￥899.00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 最新专题区域 -->
+  <div class="special-section">
+    <div class="title">
+      <h3>最新专题</h3>
+      <a class="all" data-page="special-all">查看全部 <i class="fas fa-chevron-right"></i></a>
+    </div>
+    <div class="content">
+      <div class="special-grid">
+        <div class="special-item" data-page="special-1">
+          <div class="special-image">
+            <img src="./uploads6/1.png" alt="春季健康饮食指南">
+          </div>
+          <div class="special-info">
+            <h4>春季健康饮食指南</h4>
+            <p>时令食材推荐与健康搭配</p>
+          </div>
+        </div>
+        <div class="special-item" data-page="special-2">
+          <div class="special-image">
+            <img src="./uploads6/2.png" alt="厨房收纳小妙招">
+          </div>
+          <div class="special-info">
+            <h4>厨房收纳小妙招</h4>
+            <p>让厨房整洁有序</p>
+          </div>
+        </div>
+        <div class="special-item" data-page="special-3">
+          <div class="special-image">
+            <img src="./uploads6/3.png" alt="春季养生茶饮">
+          </div>
+          <div class="special-info">
+            <h4>春季养生茶饮</h4>
+            <p>养肝护肝，祛湿排毒</p>
+          </div>
+        </div>
+        <div class="special-item" data-page="special-4">
+          <div class="special-image">
+            <img src="./uploads6/4.png" alt="智能家居新体验">
+          </div>
+          <div class="special-info">
+            <h4>智能家居新体验</h4>
+            <p>科技改变生活</p>
+          </div>
+        </div>
+        <div class="special-item" data-page="special-5">
+          <div class="special-image">
+            <img src="./uploads6/5.png" alt="春季护肤指南">
+          </div>
+          <div class="special-info">
+            <h4>春季护肤指南</h4>
+            <p>应对换季肌肤问题</p>
+          </div>
+        </div>
+        <div class="special-item" data-page="special-6">
+          <div class="special-image">
+            <img src="./uploads6/6.png" alt="亲子烘焙时光">
+          </div>
+          <div class="special-info">
+            <h4>亲子烘焙时光</h4>
+            <p>与孩子一起动手做美食</p>
+          </div>
+        </div>
+        <div class="special-item" data-page="special-7">
+          <div class="special-image">
+            <img src="./uploads6/7.png" alt="春季运动装备推荐">
+          </div>
+          <div class="special-info">
+            <h4>春季运动装备推荐</h4>
+            <p>舒适运动，享受春天</p>
+          </div>
+        </div>
+        <div class="special-item" data-page="special-8">
+          <div class="special-image">
+            <img src="./uploads6/8.png" alt="阳台种植指南">
+          </div>
+          <div class="special-info">
+            <h4>阳台种植指南</h4>
+            <p>在家也能享受种植乐趣</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 底部 footer -->
+<div class="footer">
+  <div class="wrapper">
+    <div class="service">
+      <ul>
+        <li>
+          <a data-page="service-price">
+            <div class="service-item">
+              <i class="fas fa-tag"></i>
+              <h5>价格亲民</h5>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a data-page="service-logistics">
+            <div class="service-item">
+              <i class="fas fa-shipping-fast"></i>
+              <h5>物流快捷</h5>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a data-page="service-quality">
+            <div class="service-item">
+              <i class="fas fa-leaf"></i>
+              <h5>品质新鲜</h5>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a data-page="service-after">
+            <div class="service-item">
+              <i class="fas fa-shield-alt"></i>
+              <h5>售后无忧</h5>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+      <div class="help">
+        <dl>
+          <dt>购物指南</dt>
+          <dd><a data-page="help-process">购物流程</a></dd>
+          <dd><a data-page="help-payment">支付方式</a></dd>
+          <dd><a data-page="help-after">售后规则</a></dd>
+        </dl>
+        <dl>
+          <dt>配送方式</dt>
+          <dd><a data-page="help-shipping">配送运费</a></dd>
+          <dd><a data-page="help-range">配送范围</a></dd>
+          <dd><a data-page="help-time">配送时间</a></dd>
+        </dl>
+        <dl>
+          <dt>关于我们</dt>
+          <dd><a data-page="about-rules">平台规则</a></dd>
+          <dd><a data-page="about-contact">联系我们</a></dd>
+          <dd><a data-page="about-feedback">问题反馈</a></dd>
+        </dl>
+        <dl>
+          <dt>售后服务</dt>
+          <dd><a data-page="after-policy">售后政策</a></dd>
+          <dd><a data-page="after-refund">退款说明</a></dd>
+          <dd><a data-page="after-cancel">取消订单</a></dd>
+        </dl>
+        <dl>
+          <dt>服务热线</dt>
+          <dd><a data-page="service-online">在线客服 <i class="fas fa-headset"></i></a></dd>
+          <dd><a data-page="service-phone">客服电话 400-0000-000</a></dd>
+          <dd><a data-page="service-time">工作时间 周一至周日 8:00-18:00</a></dd>
+        </dl>
+        <div class="right">
+          <ul>
+            <li>
+              <img src="./images/wechat.png" alt="">
+              <p>微信公众号</p>
+            </li>
+            <li>
+              <img src="./images/app.png" alt="">
+              <p>APP下载二维码</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>
+          <a data-page="about">关于我们</a> &nbsp|&nbsp
+          <a data-page="help">帮助中心</a> &nbsp|&nbsp
+          <a data-page="after">售后服务</a> &nbsp|&nbsp
+          <a data-page="delivery">配送与验收</a> &nbsp|&nbsp
+          <a data-page="cooperation">商务合作</a> &nbsp|&nbsp
+          <a data-page="search">搜索推荐</a> &nbsp|&nbsp
+        </p>
+        <p><a data-page="copyright">@CopyRight © 小兔鲜</a></p>
+      </div>
+    </div>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
